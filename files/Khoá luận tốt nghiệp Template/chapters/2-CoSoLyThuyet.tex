@@ -1,0 +1,37 @@
+Thông tin giới thiệu, tóm tắt chương (khoảng 3-8 dòng). Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
+
+
+\section{Nội dung 1}
+Mạng nơ-ron nhân tạo gồm ba lớp: lớp đầu vào, các lớp ẩn có thể có hoặc không và lớp đầu ra, các hình tròn được gọi là các nút (node), được minh họa trong hình \ref{fig:MangNoronNhanTao}. Mỗi nút trong các lớp ẩn và lớp đầu ra liên kết với tất cả các nút trước đó với các hệ số $W$ riêng, mỗi nút cũng có một hệ số $b$ (bias) tương ứng.
+\begin{figure}[ht]
+\centering
+\includegraphics[scale=1.5]{img/ANN.pdf}
+\caption{Minh họa mạng nơ-ron nhân tạo đơn giản.}
+\label{fig:MangNoronNhanTao}
+\end{figure}
+
+Hàm kích hoạt là một thành phần rất quan trọng của mạng nơ-ron nhân tạo. Công thức tổng quát của hàm kích kích hoạt được biểu diễn như sau:
+\begin{IEEEeqnarray}{rCl}
+f(W^Tx + b) = f(w_1x_1 + w_2x_2 + \cdots + w_nx_n + b)
+\end{IEEEeqnarray}
+
+Trong đó, hàm $f(\cdot)$ có tên gọi là hàm kích hoạt, $\mathbf{W}^{T}$ là ma trận hệ số và $b$ là véc-tơ hệ số độc lập.
+
+\begin{table}[H]
+\centering
+\caption{Bảng tổng hợp một số hàm kích hoạt phổ biến.}
+\label{table:HamKichHoat}
+\begin{tabular}{|l||c|}
+\hline
+\textbf{Hàm kích hoạt} & \textbf{Công thức} \\ \hline \hline
+Binary step            &  $f\left(x\right) = 1, x \geq 0$                  \\ \hline
+Sigmoid                &  $f\left(x\right) = \frac{1}{1 + e^{-x}}$                  \\ \hline
+Tanh                   &  $\tanh\left(x\right) = \frac{1}{2 + e^{-2x}} - 1$                \\ \hline
+Linear                 &  $f\left(x\right) = ax$                    \\ \hline
+ReLU                   &  $f\left(x\right) = \max(0, x)$                    \\ \hline
+Leaky ReLU             &  \begin{tabular}[c]{@{}c@{}}$f\left(x\right) = ax, x < 0;$\\ $f\left(x\right) = x, x \geq 0$\end{tabular}                  \\ \hline
+Softmax                &  $f\left(x_i\right) = \frac{\exp\left(x_i\right)}{\sum_j\exp\left(x_j\right)}$                  \\ \hline
+\end{tabular}
+\end{table}
+\section{Nội dung 2}
+There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable. If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything embarrassing hidden in the middle of text. All the Lorem Ipsum generators on the Internet tend to repeat predefined chunks as necessary, making this the first true generator on the Internet. It uses a dictionary of over 200 Latin words, combined with a handful of model sentence structures, to generate Lorem Ipsum which looks reasonable. The generated Lorem Ipsum is therefore always free from repetition, injected humour, or non-characteristic words etc.
